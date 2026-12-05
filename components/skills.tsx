@@ -1,35 +1,51 @@
 const groups = [
   {
-    label: "Back-End",
-    items: ["Next.js", "Node.js", "Python", "PHP", "Laravel", "Supabase", "Firebase"],
+    label: "Languages",
+    items: ["TypeScript", "JavaScript", "Python", "SQL (PL/pgSQL, T-SQL)", "PHP", "Rust (Tauri)", "HTML", "CSS"],
   },
   {
     label: "Front-End",
-    items: ["React", "Next.js", "Vite", "TailwindCSS"],
+    items: ["React 19", "Next.js 16 (App Router)", "Tailwind CSS 4", "shadcn/ui", "Framer Motion", "GSAP", "Recharts", "React Flow", "dnd-kit", "Vite", "Tauri v2 (desktop)"],
   },
   {
-    label: "Languages",
-    items: ["TypeScript", "JavaScript", "Python", "PHP", "SQL"],
+    label: "Back-End & APIs",
+    items: ["Node.js", "Route Handlers & Middleware", "REST APIs", "Webhooks", "NextAuth (Auth.js)", "MCP servers", "Zod", "Laravel"],
   },
   {
-    label: "Deployment",
-    items: ["Vercel", "Cloudflare", "Azure"],
+    label: "Databases",
+    items: ["PostgreSQL", "Supabase (RLS, triggers, Realtime, Storage)", "SQL Server / Azure SQL", "Neon", "Firebase", "Pinecone", "PGlite", "SQLite"],
   },
   {
-    label: "Automation",
-    items: ["n8n", "Zapier", "Docsautomator"],
+    label: "AI & LLMs",
+    items: ["Claude API (Opus, Sonnet, Haiku)", "Azure OpenAI", "OpenAI SDK", "Tool / function calling", "RAG & grounded chat", "Prompt engineering", "AI guardrails", "Claude Code", "Cursor"],
   },
   {
-    label: "AI Tools",
-    items: ["Cursor", "Claude CLI", "Claude API"],
+    label: "Automation & Integrations",
+    items: ["n8n", "Zapier", "HubSpot API", "monday.com API", "Geotab API", "Hubstaff API", "Microsoft Graph", "Google Workspace APIs", "Meta / TikTok / LinkedIn APIs", "QuickBooks", "Playwright", "Web scraping", "Softr", "Attio", "DocsAutomator", "Bitrix24", "Duda", "WordPress"],
   },
   {
-    label: "Productivity",
-    items: ["Monday.com", "Microsoft Teams", "Google Workspace", "Bitrix24"],
+    label: "Cloud & DevOps",
+    items: ["Vercel (Cron, Runtime Cache)", "Microsoft Azure", "Google Cloud Platform", "GitHub Actions CI/CD", "Azure DevOps", "Docker", "Cloudflare", "Sentry", "Git"],
   },
   {
-    label: "Platforms",
-    items: ["Attio", "Softr", "Duda", "WordPress"],
+    label: "Security & Identity",
+    items: ["OAuth 2.0", "OpenID Connect (PKCE)", "SSO (Google, Entra ID)", "JWT / JWKS", "RBAC", "Row-Level Security", "argon2id", "Audit logging", "OWASP reviews", "Secret scanning", "HIPAA-aware design"],
+  },
+  {
+    label: "Data & ETL",
+    items: ["ETL pipelines", "pandas", "Data cleaning & dedupe", "Financial reconciliation", "SheetJS / ExcelJS / openpyxl", "pdf-lib", "jsPDF"],
+  },
+  {
+    label: "Testing & Quality",
+    items: ["Vitest", "Playwright (E2E)", "Testing Library", "Node.js test runner", "PGlite", "CI quality gates", "Code review"],
+  },
+  {
+    label: "Email & Deliverability",
+    items: ["Gmail / Google Workspace", "Microsoft Graph mail", "Resend", "SPF / DKIM / DMARC", "DNS", "Mailbox warm-up", "RFC 8058 unsubscribe", "Spam Act compliance"],
+  },
+  {
+    label: "Web, SEO & Analytics",
+    items: ["Static site generation", "Technical SEO", "JSON-LD", "XML sitemaps", "llms.txt", "Search Console", "Tag Manager", "UTM attribution", "Lead scoring"],
   },
 ] as const
 
@@ -43,21 +59,23 @@ export function Skills() {
             Tools of the trade.
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-            The stack I reach for, grouped by what they actually do.
+            The stack I ship with in production, grouped by what it actually does.
           </p>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-border rounded-lg overflow-hidden border border-border">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-border rounded-lg overflow-hidden border border-border">
           {groups.map((g) => (
             <div key={g.label} className="bg-background p-6 hover:bg-card transition-colors">
-              <p className="eyebrow mb-4">// {g.label.toLowerCase()}</p>
-              <ul className="space-y-2">
+              <div className="flex items-baseline justify-between mb-4">
+                <p className="eyebrow">// {g.label.toLowerCase()}</p>
+                <span className="font-mono text-[10px] text-muted-foreground">{g.items.length}</span>
+              </div>
+              <ul className="flex flex-wrap gap-1.5">
                 {g.items.map((item) => (
                   <li
                     key={item}
-                    className="text-sm text-foreground/90 flex items-center gap-2 font-mono"
+                    className="font-mono text-[11px] px-2 py-0.5 rounded border border-border text-foreground/85"
                   >
-                    <span className="text-primary/60 text-xs">▍</span>
                     {item}
                   </li>
                 ))}

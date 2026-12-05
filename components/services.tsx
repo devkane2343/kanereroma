@@ -1,37 +1,53 @@
-import { Code2, Workflow, Network, Boxes } from "lucide-react"
+import { Code2, Bot, Workflow, Database, ShieldCheck, Megaphone } from "lucide-react"
 
 const services = [
   {
     num: "01",
     icon: Code2,
-    title: "Full-Stack Web Development",
+    title: "Full-Stack Platforms",
     description:
-      "End-to-end web applications with Next.js, React, Node.js, and Supabase — from architecture and database design to deployment and observability.",
-    tags: ["Next.js", "React", "Node.js", "TypeScript"],
+      "Production web platforms on Next.js, React, TypeScript and Supabase — from the data model and row-level security to API routes, CI and deployment, built to run a whole business.",
+    tags: ["Next.js 16", "React 19", "TypeScript", "Supabase"],
   },
   {
     num: "02",
-    icon: Workflow,
-    title: "AI & Workflow Automation",
+    icon: Bot,
+    title: "AI Engineering",
     description:
-      "Self-hosted n8n workflows, Zapier-to-n8n migrations, and AI-assisted automations that eliminate manual processes and scale operations.",
-    tags: ["n8n", "Zapier", "Claude", "Cursor"],
+      "LLM assistants with tool calling and knowledge-base grounding on Claude and Azure OpenAI, plus MCP servers — with guardrails built in: field allow-lists, rate limits, per-user quotas and spend kill switches.",
+    tags: ["Claude API", "Azure OpenAI", "MCP", "RAG"],
   },
   {
     num: "03",
-    icon: Network,
-    title: "Systems Architecture",
+    icon: Workflow,
+    title: "Workflow Automation & Integrations",
     description:
-      "HIPAA-compliant infrastructure, scalable backends, and technical frameworks that turn business operations into reliable, auditable systems.",
-    tags: ["Supabase", "PostgreSQL", "HIPAA", "Vercel"],
+      "n8n workflows, Zapier-to-n8n migrations (including HIPAA-compliant ones) and integrations with HubSpot, monday.com, Google Workspace, Microsoft Graph and Hubstaff.",
+    tags: ["n8n", "Zapier", "HubSpot", "Microsoft Graph"],
   },
   {
     num: "04",
-    icon: Boxes,
-    title: "API Integration & Data Pipelines",
+    icon: Database,
+    title: "Data Pipelines & Billing",
     description:
-      "Reliable data pipelines and SaaS integrations across Attio, Softr, and internal systems — keeping workflows synced and data accurate.",
-    tags: ["Python", "REST", "Webhooks", "Attio"],
+      "ETL pipelines, CRM mirrors and billing engines in Python and SQL — rate-limited API clients, incremental sync and reconciliation gates that make the numbers trustworthy.",
+    tags: ["Python", "PostgreSQL", "Azure SQL", "ETL"],
+  },
+  {
+    num: "05",
+    icon: ShieldCheck,
+    title: "Identity, Security & Compliance",
+    description:
+      "Single sign-on with Google Workspace and Microsoft Entra ID (OAuth 2.0 / OIDC), role-based access, row-level security, audit logging, OWASP reviews and HIPAA-aware workflow design.",
+    tags: ["OIDC / SSO", "RBAC", "RLS", "HIPAA"],
+  },
+  {
+    num: "06",
+    icon: Megaphone,
+    title: "Lead Generation, Outreach & SEO",
+    description:
+      "AI-personalised outreach with deliverability done properly (SPF, DKIM, DMARC, one-click unsubscribe), bot-resistant tracking and lead scoring, plus static sites with technical SEO.",
+    tags: ["Gmail", "SPF / DKIM / DMARC", "JSON-LD", "Lead scoring"],
   },
 ] as const
 
@@ -45,8 +61,8 @@ export function Services() {
             What I build.
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-            Four overlapping disciplines I combine on every engagement — from solo systems
-            to client production environments.
+            Six overlapping disciplines I combine on every engagement — from internal platforms to
+            client-facing production systems.
           </p>
         </div>
 

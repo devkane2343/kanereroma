@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#111c2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22d3ee"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="800" fill="url(#bg)"/>
+  <rect width="1280" height="800" fill="url(#grid)" opacity="0.5"/>
+
+  <!-- Title bar -->
+  <rect x="60" y="50" width="1160" height="60" rx="8" fill="#0f172a" stroke="#1e293b"/>
+  <circle cx="90" cy="80" r="8" fill="#22d3ee"/>
+  <text x="116" y="86" font-family="ui-monospace, monospace" font-size="14" fill="#94a3b8">apmg / outreach console · lead-to-sale funnel</text>
+  <text x="1196" y="86" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" fill="#64748b">next.js · supabase · n8n · claude</text>
+
+  <!-- Row 1 -->
+  <text x="60" y="160" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">01 · SOURCE &amp; WRITE</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="60" y="176" width="260" height="120" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="82" y="212" font-size="18" font-weight="600" fill="#e2e8f0">Lead sources</text>
+    <text x="82" y="240" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">google maps · bing maps</text>
+    <text x="82" y="260" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">linkedin exports</text>
+    <text x="82" y="280" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">n8n contact-page scraper</text>
+
+    <rect x="360" y="176" width="260" height="120" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="382" y="212" font-size="18" font-weight="600" fill="#e2e8f0">Lead ETL</text>
+    <text x="382" y="240" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">column mapper · dedupe</text>
+    <text x="382" y="260" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">email validation</text>
+    <text x="382" y="280" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">93 categories mapped</text>
+
+    <rect x="660" y="176" width="260" height="120" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="682" y="212" font-size="18" font-weight="600" fill="#e2e8f0">Customer guard</text>
+    <text x="682" y="240" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">address · domain · name</text>
+    <text x="682" y="260" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">228 clients matched</text>
+    <text x="682" y="280" font-family="ui-monospace, monospace" font-size="12" fill="#22d3ee">529 leads blocked</text>
+
+    <rect x="960" y="176" width="260" height="120" rx="10" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5"/>
+    <text x="982" y="212" font-size="18" font-weight="600" fill="#e2e8f0">Claude drafts</text>
+    <text x="982" y="240" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">sector knowledge bases</text>
+    <text x="982" y="260" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">8 service templates</text>
+    <text x="982" y="280" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">one rate-limit control</text>
+  </g>
+  <g stroke="#22d3ee" stroke-width="1.5" fill="none" opacity="0.7">
+    <path d="M 320 236 L 356 236" marker-end="url(#arrow)"/>
+    <path d="M 620 236 L 656 236" marker-end="url(#arrow)"/>
+    <path d="M 920 236 L 956 236" marker-end="url(#arrow)"/>
+    <path d="M 1090 296 C 1090 340, 190 320, 190 366" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- Row 2 -->
+  <text x="60" y="360" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">02 · SEND, TRACK &amp; HAND OFF</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="60" y="376" width="260" height="120" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="82" y="412" font-size="18" font-weight="600" fill="#e2e8f0">n8n → Gmail</text>
+    <text x="82" y="440" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">spf · dkim · dmarc pass</text>
+    <text x="82" y="460" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">rfc 8058 one-click unsub</text>
+    <text x="82" y="480" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">per-email send ledger</text>
+
+    <rect x="360" y="376" width="260" height="120" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="382" y="412" font-size="18" font-weight="600" fill="#e2e8f0">Customer portal</text>
+    <text x="382" y="440" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">branded domain</text>
+    <text x="382" y="460" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">consent-gated enquiries</text>
+    <text x="382" y="480" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">claude haiku assistant</text>
+
+    <rect x="660" y="376" width="260" height="120" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="682" y="412" font-size="18" font-weight="600" fill="#e2e8f0">Telemetry &amp; scoring</text>
+    <text x="682" y="440" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">link-scanner filtering</text>
+    <text x="682" y="460" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">portal-intent lead score</text>
+    <text x="682" y="480" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">postgres trigger parity</text>
+
+    <rect x="960" y="376" width="260" height="120" rx="10" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5"/>
+    <text x="982" y="412" font-size="18" font-weight="600" fill="#e2e8f0">Sales hand-off</text>
+    <text x="982" y="440" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">human-approved follow-ups</text>
+    <text x="982" y="460" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">one-click to sales queue</text>
+    <text x="982" y="480" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">ai enquiry summaries</text>
+  </g>
+  <g stroke="#22d3ee" stroke-width="1.5" fill="none" opacity="0.7">
+    <path d="M 320 436 L 356 436" marker-end="url(#arrow)"/>
+    <path d="M 620 436 L 656 436" marker-end="url(#arrow)"/>
+    <path d="M 920 436 L 956 436" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- Accent rule -->
+  <rect x="60" y="540" width="1160" height="4" rx="2" fill="url(#accent)" opacity="0.8"/>
+
+  <!-- Bottom stat strip -->
+  <rect x="60" y="580" width="1160" height="120" rx="10" fill="#0f172a" stroke="#1e293b"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="96" y="638" font-size="32" font-weight="600" fill="#e2e8f0">8,000+</text>
+    <text x="96" y="666" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">LEADS IN TWO WEEKS</text>
+    <text x="386" y="638" font-size="32" font-weight="600" fill="#e2e8f0">3,400+</text>
+    <text x="386" y="666" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">SENDS LOGGED</text>
+    <text x="676" y="638" font-size="32" font-weight="600" fill="#e2e8f0">6.5%</text>
+    <text x="676" y="666" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">EXISTING CLIENTS BLOCKED</text>
+    <text x="966" y="638" font-size="32" font-weight="600" fill="#e2e8f0">1,350+</text>
+    <text x="966" y="666" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">TESTS ACROSS BOTH CODEBASES</text>
+  </g>
+  <text x="640" y="750" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#475569">internal console · google workspace sso · role-gated</text>
+</svg>

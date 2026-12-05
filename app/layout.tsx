@@ -7,18 +7,26 @@ import { Suspense } from "react"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "Jan Kane Reroma — Full-Stack Developer & Systems Architect",
+  title: "Jan Kane Reroma — Full-Stack Developer & AI Engineer",
   description:
-    "Full-Stack Web Developer and Systems Architect specializing in Next.js, React, Node.js, Supabase, n8n, and AI Automation. I design and deploy scalable, production-grade systems that turn business operations into measurable outcomes.",
+    "Full Stack Developer and AI Engineer building production web platforms, AI assistants and workflow automation with Next.js, React, TypeScript, Python, Supabase and n8n — integrating Claude, Azure OpenAI and business APIs like HubSpot, monday.com and Microsoft Graph into secure, well-tested systems.",
   keywords: [
     "Full-Stack Developer",
-    "Systems Architect",
+    "AI Engineer",
+    "Automation & Integrations Specialist",
     "Next.js",
     "React",
+    "TypeScript",
     "Node.js",
+    "Python",
     "Supabase",
+    "PostgreSQL",
     "n8n",
-    "AI Automation",
+    "Claude API",
+    "Azure OpenAI",
+    "Model Context Protocol",
+    "HubSpot",
+    "monday.com",
     "API Integration",
     "Jan Kane Reroma",
     "Kane Reroma",
@@ -28,9 +36,9 @@ export const metadata: Metadata = {
     icon: "/favicon.png",
   },
   openGraph: {
-    title: "Jan Kane Reroma — Full-Stack Developer & Systems Architect",
+    title: "Jan Kane Reroma — Full-Stack Developer & AI Engineer",
     description:
-      "Production-grade web systems, AI automation, and scalable API integrations. Building end-to-end solutions that drive operational change.",
+      "Production web platforms, AI assistants and workflow automation for teams in the USA, Australia and the Philippines.",
     url: "https://kanereroma.vercel.app",
     siteName: "Jan Kane Reroma",
     locale: "en_US",
@@ -38,9 +46,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Jan Kane Reroma — Full-Stack Developer & Systems Architect",
+    title: "Jan Kane Reroma — Full-Stack Developer & AI Engineer",
     description:
-      "Production-grade web systems, AI automation, and scalable API integrations.",
+      "Production web platforms, AI assistants and workflow automation.",
   },
 }
 

@@ -6,15 +6,19 @@ import { ThreeScene } from "./three-scene"
 
 const techStack = [
   { src: "https://cdn.simpleicons.org/nextdotjs/FFFFFF", alt: "Next.js" },
-  { src: "https://cdn.simpleicons.org/typescript/3178C6", alt: "TypeScript" },
   { src: "https://cdn.simpleicons.org/react/61DAFB", alt: "React" },
+  { src: "https://cdn.simpleicons.org/typescript/3178C6", alt: "TypeScript" },
   { src: "https://cdn.simpleicons.org/nodedotjs/5FA04E", alt: "Node.js" },
   { src: "https://cdn.simpleicons.org/python/3776AB", alt: "Python" },
+  { src: "https://cdn.simpleicons.org/postgresql/4169E1", alt: "PostgreSQL" },
   { src: "https://cdn.simpleicons.org/supabase/3ECF8E", alt: "Supabase" },
+  { src: "https://cdn.simpleicons.org/claude/D97757", alt: "Claude (Anthropic)" },
+  { src: "https://cdn.simpleicons.org/modelcontextprotocol/FFFFFF", alt: "Model Context Protocol" },
   { src: "https://cdn.simpleicons.org/n8n/EA4B71", alt: "n8n" },
+  { src: "https://cdn.simpleicons.org/hubspot/FF7A59", alt: "HubSpot" },
   { src: "https://cdn.simpleicons.org/tailwindcss/06B6D4", alt: "Tailwind CSS" },
   { src: "https://cdn.simpleicons.org/vercel/FFFFFF", alt: "Vercel" },
-  { src: "https://cdn.simpleicons.org/cloudflare/F38020", alt: "Cloudflare" },
+  { src: "https://cdn.simpleicons.org/googlecloud/4285F4", alt: "Google Cloud" },
 ]
 
 export function Hero() {
@@ -45,20 +49,21 @@ export function Hero() {
             </span>
           </div>
 
-          <p className="eyebrow mb-4">// full-stack developer · systems architect</p>
+          <p className="eyebrow mb-4">// full-stack developer · ai engineer · automation &amp; integrations</p>
 
           <h1 className="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-semibold tracking-tight text-foreground mb-6 text-balance">
             Jan Kane T. <span className="bg-gradient-to-r from-foreground via-foreground to-primary bg-clip-text text-transparent">Reroma</span>
           </h1>
 
           <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mb-4 leading-relaxed text-balance">
-            I design and deploy <span className="text-foreground">production-grade systems</span> that streamline operations through advanced API integrations, automated workflows, and intelligent data pipelines.
+            I build <span className="text-foreground">production web platforms, AI assistants and workflow automation</span>, wiring large language models and business APIs into secure, well-tested systems.
           </p>
 
           <p className="text-sm sm:text-base text-muted-foreground/80 max-w-2xl mb-10 leading-relaxed">
-            Currently building automation infrastructure at{" "}
-            <span className="font-mono text-foreground/90">Powerhouse Ventures</span> (Sydney) and{" "}
-            <span className="font-mono text-foreground/90">Simple.biz / Gridline Analytics</span> (New York).
+            Currently AI Engineer at{" "}
+            <span className="font-mono text-foreground/90">Locale Homes</span> (Perth), AI Solutions Architect at{" "}
+            <span className="font-mono text-foreground/90">APMG Services</span> (Victoria), and Full-Stack Developer at{" "}
+            <span className="font-mono text-foreground/90">Simple.biz</span> (New York).
           </p>
 
           <div className="flex flex-col sm:flex-row gap-3 justify-center items-center mb-16">

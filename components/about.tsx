@@ -1,8 +1,8 @@
 const stats = [
-  { value: "3+", label: "yrs production" },
-  { value: "10+", label: "systems shipped" },
-  { value: "3", label: "countries served" },
-  { value: "2", label: "concurrent roles" },
+  { value: "1,200+", label: "employees on the payroll platform I built" },
+  { value: "100K+", label: "fleet devices billed per monthly run" },
+  { value: "8,000+", label: "leads sourced in two weeks" },
+  { value: "3+", label: "yrs shipping production systems" },
 ] as const
 
 export function About() {
@@ -12,7 +12,7 @@ export function About() {
         <div className="mb-12">
           <p className="eyebrow mb-3">// 01 · about</p>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-foreground max-w-3xl">
-            I immerse myself in a client&apos;s business before a single line of code is written.
+            I learn how a client&apos;s business actually runs before I write a line of code.
           </h2>
         </div>
 
@@ -35,19 +35,24 @@ export function About() {
 
           <div className="space-y-6 text-base sm:text-lg text-muted-foreground leading-relaxed">
             <p className="animate-about-para">
-              I&apos;m a <span className="text-foreground">Full-Stack Web Developer and Systems Architect</span> specializing in
-              Next.js, React, Node.js, Supabase, n8n, and AI Automation. I design and deploy scalable, production-grade
-              systems that streamline operations through advanced API integrations, automated workflows, and intelligent
-              data pipelines.
+              I&apos;m a <span className="text-foreground">Full Stack Developer and AI Engineer</span> with 3+ years of
+              experience building and running production web platforms, AI assistants and workflow automation for
+              companies in the USA, Australia and the Philippines. I specialise in Next.js, React, TypeScript, Node.js,
+              Python, PostgreSQL (Supabase), SQL Server and n8n.
             </p>
             <p className="animate-about-para-delayed">
-              What sets me apart is cross-domain thinking — spanning <span className="text-foreground">development, business
-              logic, and systems architecture</span>. I deliver end-to-end solutions that don&apos;t just work technically,
-              but drive real operational change: enhanced efficiency, reduced costs, and measurable business impact.
+              I integrate <span className="text-foreground">large language models</span> (Claude / Anthropic, Azure
+              OpenAI) and <span className="text-foreground">business APIs</span> (HubSpot, monday.com, Geotab, Google
+              Workspace, Microsoft Graph) into secure, well-tested systems, with single sign-on, row-level security,
+              audit trails and CI on every change.
             </p>
             <p className="animate-about-para-delayed">
-              Currently working two concurrent roles — automation infrastructure at Powerhouse Ventures (Sydney, AU) by
-              day, and AI/API systems at Simple.biz / Gridline Analytics (New York, US) by night.
+              What sets me apart: I learn the operations, constraints and goals first, then deliver end-to-end
+              solutions that improve efficiency, reduce costs and drive measurable impact.
+            </p>
+            <p className="animate-about-para-delayed">
+              Right now I&apos;m AI Engineer at Locale Homes Australia (Perth), AI Solutions &amp; Innovation Architect at
+              APMG Services (Victoria) and Full-Stack Developer at Simple.biz (New York).
             </p>
           </div>
         </div>

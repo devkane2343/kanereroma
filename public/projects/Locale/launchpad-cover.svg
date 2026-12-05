@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#111c2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22d3ee"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="800" fill="url(#bg)"/>
+  <rect width="1280" height="800" fill="url(#grid)" opacity="0.5"/>
+
+  <!-- Title bar -->
+  <rect x="60" y="50" width="1160" height="60" rx="8" fill="#0f172a" stroke="#1e293b"/>
+  <circle cx="90" cy="80" r="8" fill="#22d3ee"/>
+  <text x="116" y="86" font-family="ui-monospace, monospace" font-size="14" fill="#94a3b8">locale / launchpad · internal operations platform</text>
+  <text x="1196" y="86" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" fill="#64748b">next.js 16 · react 19</text>
+
+  <!-- Sources column -->
+  <text x="60" y="160" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">SOURCES · READ-ONLY</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="60" y="176" width="300" height="74" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="82" y="208" font-size="18" font-weight="600" fill="#e2e8f0">HubSpot CRM</text>
+    <text x="82" y="232" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">deals · contacts · pipeline</text>
+
+    <rect x="60" y="262" width="300" height="74" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="82" y="294" font-size="18" font-weight="600" fill="#e2e8f0">monday.com</text>
+    <text x="82" y="318" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">17 boards · 19,000+ items</text>
+
+    <rect x="60" y="348" width="300" height="74" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="82" y="380" font-size="18" font-weight="600" fill="#e2e8f0">SharePoint</text>
+    <text x="82" y="404" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">microsoft graph · sites.selected</text>
+
+    <rect x="60" y="434" width="300" height="74" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="82" y="466" font-size="18" font-weight="600" fill="#e2e8f0">Builder portals</text>
+    <text x="82" y="490" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">playwright · headless chromium</text>
+
+    <rect x="60" y="520" width="300" height="74" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="82" y="552" font-size="18" font-weight="600" fill="#e2e8f0">Ad platforms</text>
+    <text x="82" y="576" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">meta · tiktok · linkedin</text>
+  </g>
+
+  <!-- Arrows sources -> core -->
+  <g stroke="#22d3ee" stroke-width="1.5" fill="none" opacity="0.7">
+    <path d="M 360 213 C 420 213, 420 360, 470 380" marker-end="url(#arrow)"/>
+    <path d="M 360 299 C 410 299, 420 370, 470 386" marker-end="url(#arrow)"/>
+    <path d="M 360 385 L 470 392" marker-end="url(#arrow)"/>
+    <path d="M 360 471 C 410 471, 420 410, 470 398" marker-end="url(#arrow)"/>
+    <path d="M 360 557 C 420 557, 420 420, 470 404" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- Core -->
+  <rect x="474" y="250" width="332" height="290" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5"/>
+  <text x="498" y="286" font-family="ui-monospace, monospace" font-size="12" fill="#22d3ee">13 VERCEL CRON JOBS</text>
+  <text x="498" y="308" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">watermarks · refetch queues · leases</text>
+  <rect x="498" y="324" width="284" height="4" rx="2" fill="url(#accent)"/>
+  <text x="498" y="372" font-family="system-ui, sans-serif" font-size="26" font-weight="600" fill="#e2e8f0">Supabase</text>
+  <text x="498" y="402" font-family="system-ui, sans-serif" font-size="26" font-weight="600" fill="#e2e8f0">PostgreSQL</text>
+  <text x="498" y="440" font-family="ui-monospace, monospace" font-size="13" fill="#94a3b8">160+ tables · 80 migrations</text>
+  <text x="498" y="464" font-family="ui-monospace, monospace" font-size="13" fill="#94a3b8">row-level security everywhere</text>
+  <text x="498" y="488" font-family="ui-monospace, monospace" font-size="13" fill="#94a3b8">realtime · full-text search</text>
+  <text x="498" y="520" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">entra id sso (oidc)</text>
+
+  <!-- Arrows core -> modules -->
+  <g stroke="#22d3ee" stroke-width="1.5" fill="none" opacity="0.7">
+    <path d="M 806 380 C 860 380, 860 213, 914 213" marker-end="url(#arrow)"/>
+    <path d="M 806 388 C 860 388, 860 299, 914 299" marker-end="url(#arrow)"/>
+    <path d="M 806 395 L 914 385" marker-end="url(#arrow)"/>
+    <path d="M 806 402 C 860 402, 860 471, 914 471" marker-end="url(#arrow)"/>
+    <path d="M 806 410 C 860 410, 860 557, 914 557" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- Modules column -->
+  <text x="920" y="160" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">MODULES</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="920" y="176" width="300" height="74" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="942" y="208" font-size="18" font-weight="600" fill="#e2e8f0">Jarvis AI assistant</text>
+    <text x="942" y="232" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">azure openai · tool calling</text>
+
+    <rect x="920" y="262" width="300" height="74" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="942" y="294" font-size="18" font-weight="600" fill="#e2e8f0">HomeScope quotes</text>
+    <text x="942" y="318" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">9 builders · 108 boards · pdf</text>
+
+    <rect x="920" y="348" width="300" height="74" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="942" y="380" font-size="18" font-weight="600" fill="#e2e8f0">Sales pipeline</text>
+    <text x="942" y="404" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">deals · consultants · land lots</text>
+
+    <rect x="920" y="434" width="300" height="74" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="942" y="466" font-size="18" font-weight="600" fill="#e2e8f0">Marketing attribution</text>
+    <text x="942" y="490" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">ad spend to deals</text>
+
+    <rect x="920" y="520" width="300" height="74" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="942" y="552" font-size="18" font-weight="600" fill="#e2e8f0">HR master list</text>
+    <text x="942" y="576" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">live org chart · realtime</text>
+  </g>
+
+  <!-- Bottom stat strip -->
+  <rect x="60" y="640" width="1160" height="100" rx="10" fill="#0f172a" stroke="#1e293b"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="96" y="690" font-size="30" font-weight="600" fill="#e2e8f0">64</text>
+    <text x="96" y="716" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">API ROUTES</text>
+    <text x="386" y="690" font-size="30" font-weight="600" fill="#e2e8f0">3,100+</text>
+    <text x="386" y="716" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">AUTOMATED TESTS</text>
+    <text x="676" y="690" font-size="30" font-weight="600" fill="#e2e8f0">~6 wks</text>
+    <text x="676" y="716" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">TO SHIP THE CORE</text>
+    <text x="966" y="690" font-size="30" font-weight="600" fill="#e2e8f0">~61%</text>
+    <text x="966" y="716" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">OF COMMITS (LEAD DEV)</text>
+  </g>
+</svg>

@@ -7,7 +7,7 @@ interface CvModalProps {
 }
 
 export function CvModal({ children }: CvModalProps) {
-  const cvPath = "/Kane Reroma - Updated CV.pdf";
+  const cvPath = "/Kane Reroma - CV.pdf";
 
   const handleDownload = () => {
     window.open(cvPath, "_blank");
@@ -20,7 +20,7 @@ export function CvModal({ children }: CvModalProps) {
         <DialogHeader>
           <DialogTitle>My CV</DialogTitle>
           <DialogDescription>
-            View and download my updated curriculum vitae.
+            View and download my CV (updated November 2026).
           </DialogDescription>
         </DialogHeader>
         <div className="flex-grow overflow-hidden">

@@ -7,7 +7,7 @@ type Experience = {
   period: string
   status?: "current" | "completed"
   summary: string
-  bullets: string[]
+  bullets?: string[]
   tags: string[]
   icon?: string
   iconClassName?: string
@@ -15,58 +15,111 @@ type Experience = {
 
 const experiences: Experience[] = [
   {
-    role: "Automation Workflow Specialist",
-    company: "Powerhouse Ventures Ltd.",
-    location: "Sydney, Australia",
-    period: "April 2026 — Present",
+    role: "AI Engineer",
+    company: "Locale Homes Australia (Locale Group)",
+    location: "Perth, WA, Australia · Remote",
+    period: "September 2026 — Present",
     status: "current",
     summary:
-      "Maintain and optimize automation-driven systems for an investment and bidding operations company. Currently leading the development of a custom CRM tailored for investment and bidding management.",
+      "Lead developer (~61% of commits, two-developer team) of Locale Launchpad, the internal operations platform for an Australian new-homes sales, finance and wealth group, unifying HubSpot, monday.com, SharePoint and builder data in one Next.js 16 app for sales, marketing, HR, accounting and operations.",
     bullets: [
-      "Built and maintained n8n automation workflows for bid tracking, notifications, and operational processes.",
-      "Managed integrations across Attio, Softr, and internal systems to improve workflow efficiency and data accuracy.",
-      "Developed internal dashboards and workflow tools for bidding and investment operations management.",
-      "Architecting a custom CRM platform for investment tracking, bidder management, and workflow automation.",
-      "Leveraging AI-assisted development (Claude) to accelerate delivery and rapid prototyping.",
+      "CRM & data sync — read-only mirrors of HubSpot and monday.com (17 boards, 19,000+ items) in Supabase PostgreSQL, kept current by 13 Vercel Cron jobs with watermarks, refetch queues, lease-based locks and API call budgets.",
+      "Jarvis AI assistant — Azure OpenAI with tool calling and knowledge-base search over SharePoint (Microsoft Graph, Sites.Selected) and PostgreSQL full-text search; per-tool field allow-lists keep commission, pricing and contact data away from the model.",
+      "HomeScope quote builder — quotes driven by builder catalogues (9 builders, 108 boards) with agreement PDFs from a custom, dependency-free PDF engine, plus a serverless Playwright / headless Chromium poller that reads builders' own portals.",
+      "Sales, marketing & HR modules — sales pipeline, deal submissions, consultant portal, Meta / TikTok / LinkedIn ad attribution, a live org chart over Supabase Realtime, n8n workflows and an MCP server for integrations.",
+      "Identity & security — Microsoft Entra ID SSO (OpenID Connect with issuer, audience, nonce and tenant checks) with per-person access grants, and Row-Level Security on every table with default grants revoked.",
+      "Delivery & quality — 80 migrations, 160+ tables and 64 API routes in about six weeks; GitHub Actions CI runs type-checks, 3,100+ automated tests (PGlite), secret scanning and a docs gate, with CODEOWNERS review on every PR.",
     ],
-    tags: ["n8n", "Attio", "Softr", "Custom CRM", "Document Automation"],
-    icon: "/powerhouse-logo.png",
-    iconClassName: "bg-[#0a2f5e] p-1",
+    tags: ["Next.js 16", "Supabase", "Azure OpenAI", "Entra ID", "Microsoft Graph", "HubSpot", "monday.com", "n8n", "MCP", "Playwright"],
+    icon: "/locale-logo.svg",
+    iconClassName: "bg-[#323232] p-1.5",
   },
   {
-    role: "AI/API Automation Specialist (Full-Stack Developer)",
-    company: "Simple.biz · client: Gridline Analytics",
-    location: "New York, USA",
+    role: "AI Solutions & Innovation Architect",
+    company: "APMG Services",
+    location: "Victoria, Australia · Remote",
+    period: "June 2026 — Present",
+    status: "current",
+    summary:
+      "Architected and built an AI-driven lead generation and outreach platform for an Australian commercial painting and property maintenance company (Commercial Painters AU): one Next.js codebase running a role-gated operations console and a public customer portal, with n8n automating the funnel from lead sourcing and AI-written outreach to sales hand-off.",
+    bullets: [
+      "Lead ETL pipeline — Google Maps, Bing Maps and LinkedIn exports into clean Supabase records with column mapping, place-ID de-duplication and email validation; 8,000+ targeted leads across 93 business categories in two weeks.",
+      "AI-personalised outreach — Claude-written cold email grounded in per-sector knowledge bases and 8 per-service templates, delivered through Gmail via authenticated n8n webhooks; 3,400+ sends logged to a per-email ledger.",
+      "Deliverability & compliance — SPF, DKIM and DMARC all passing, a staged mailbox warm-up, and Spam Act–compliant RFC 8058 one-click unsubscribe with organisation-level suppression.",
+      "Existing-customer guard — folded 265 customer spellings into 228 real clients and matched leads on address, mail domain, website and name, blocking 529 of 8,077 leads (6.5%) before send.",
+      "Telemetry, scoring & hand-off — filtered mail-gateway link scanners from genuine visits, scored leads on portal intent, and sent human-approved Claude follow-ups with one-click hand-off to sales.",
+      "Customer portal & AI assistant — consent-gated enquiries and a Claude Haiku assistant answering only from the company knowledge base, behind rate limits, a per-visitor quota and a daily spend kill switch.",
+      "Identity & access (Google Cloud) — Google Workspace SSO (OAuth 2.0 / OIDC with PKCE, JWKS-verified ID tokens), a service account with domain-wide delegation to the Admin SDK, RBAC, view-as impersonation and an audit trail.",
+      "Website & SEO — commercialpaintersau.com.au, a static Next.js site of ~1,440 pages with JSON-LD, XML sitemap, llms.txt, GTM and Search Console. Both codebases covered by 1,350+ Vitest tests and Playwright E2E tests.",
+    ],
+    tags: ["Next.js 16", "Claude API", "n8n", "Supabase", "Google Cloud", "Gmail", "jose", "Vitest", "Playwright", "SEO"],
+    icon: "/apmg-logo.webp",
+    iconClassName: "bg-white p-1.5",
+  },
+  {
+    role: "Full Stack Developer (AI/API Automation Specialist)",
+    company: "Simple.biz",
+    location: "New York, USA · Remote",
     period: "November 2025 — Present",
     status: "current",
     summary:
-      "Employed by Simple.biz (a web design & automation agency) and embedded with their client Gridline Analytics. Architect and develop scalable web solutions and AI-driven automation systems for both — including an end-to-end Billing System for a Truck Fleet Company that replaced a manual, error-prone process with a streamlined digital workflow.",
+      "Lead developer of Simple.biz's internal platforms and client systems: Simple HQ, the company's HR, payroll and operations platform; the Gridline billing system for client Gridline Software; and a HIPAA-compliant workflow migration.",
     bullets: [
-      "Advanced API integrations with Python — building reliable data pipelines that automate workflows and ensure data accuracy.",
-      "Designed and built a Custom HRIS handling payroll, attendance, orphanage budget, gift tracker, and employee profiles.",
-      "Implemented intelligent automation workflows in n8n for content generation, data processing, and system operations.",
-      "Designed scalable infrastructure and technical frameworks supporting agency operations and client project delivery.",
-      "Leading HIPAA-compliant migration of existing Zapier workflows — auditing each for data-handling risk before transition.",
-      "Built a custom automation that scores all Zapier workflows by complexity, compliance risk, and migration priority before rebuilding them in self-hosted n8n.",
+      "Simple HQ — designed and built end to end as sole developer (2,880+ commits): HR, payroll and operations for 1,200+ active employees on Next.js 16, React 19 and Supabase (~160 tables, 110+ triggers, RLS, Realtime) with 460+ API route handlers.",
+      "Payroll & payments — a seven-step Payroll Wizard with unusual-pay scoring and a bank-mismatch guardrail with AI summaries; payment dispatch across six payout processors including Wise and bank wires; PDF paystubs by email.",
+      "AI, APIs & automation — “Penny”, a Claude assistant on five surfaces with per-user daily quotas; an external REST API with per-key field grants and an MCP server; 29 n8n email workflows; Hubstaff, Google Workspace and monday.com integrations.",
+      "Security & reliability — Google Workspace SSO (NextAuth, JWT), RBAC across 10 roles, impersonation and audit logging, OWASP-based security audits, 29 Vercel Cron jobs, 11,000+ automated test cases and a public status page.",
+      "HQ Tracker (in development) — an in-house desktop time tracker to replace Hubstaff: Tauri v2 with a Rust core, a React window and a SQLite slot store, built to write tracked time straight into Simple HQ payroll.",
+      "Gridline Billing System — Python ETL and billing engine for a Geotab fleet-telematics reseller: 100,000+ devices across ~200 customer databases per monthly run, QuickBooks imports and a $0.00 reconciliation gate.",
+      "Billing portal — Next.js 16 on Azure App Service with Entra ID SSO, customer self-service (argon2id, lockout, session revocation), 59 API routes over Azure SQL and an append-only audit log; migrated a legacy FastAPI layer.",
+      "HIPAA-compliant migration — leading the move from Zapier to self-hosted n8n, with an automation that scores every workflow on complexity, compliance risk and migration priority before it is rebuilt.",
     ],
-    tags: ["Next.js", "Python", "n8n", "HIPAA", "Custom HRIS", "Billing System"],
-    icon: "/gridlinelogo.png",
+    tags: ["Next.js 16", "Supabase", "Python", "Azure SQL", "Entra ID", "Claude API", "MCP", "n8n", "HIPAA", "Tauri / Rust", "GitHub Actions"],
+    icon: "/simple-logo.png",
+    iconClassName: "bg-white p-1",
+  },
+  {
+    role: "Automation Workflow Specialist",
+    company: "Powerhouse Ventures Ltd.",
+    location: "Sydney, Australia · Remote",
+    period: "April 2026 — June 2026",
+    status: "completed",
+    summary:
+      "Developed and managed AI-driven investor operations for a Sydney investment firm, integrating APIs and webhooks to streamline business processes and reduce manual administration.",
+    bullets: [
+      "Automated fund management, bidding workflows and investor onboarding across Softr, Attio and n8n.",
+      "Generated investor documents with DocsAutomator, with automated receipt confirmations and email communications.",
+    ],
+    tags: ["n8n", "Attio", "Softr", "DocsAutomator", "Webhooks"],
+    icon: "/powerhouse-logo.png",
+    iconClassName: "bg-[#0a2f5e] p-1",
   },
   {
     role: "I.T. Systems Developer",
     company: "TESDA Regional Operations Division",
     location: "Cebu, Philippines",
-    period: "March 2023 — November 2025",
+    period: "October 2023 — November 2025",
     status: "completed",
     summary:
-      "Led full-stack development of large-scale internal systems — eliminating reliance on external contractors and delivering significant cost and time savings.",
+      "Led full-stack development of large-scale internal systems using Next.js, React, Node.js and Supabase — eliminating reliance on external contractors and delivering significant cost and time savings.",
     bullets: [
       "Performance Analytics Dashboard — real-time metrics and role-based access for organizational performance tracking.",
       "Document Management System — cloud-based approvals, digital signatures, and full audit logging.",
       "Online Application & Tracking System — workflow automation with live status notifications for applicants and staff.",
       "Official Organization Website — public-facing site with SEO optimization and dynamic content management.",
     ],
-    tags: ["Next.js", "React", "Node.js", "Supabase"],
+    tags: ["Next.js", "React", "Node.js", "Supabase", "Firebase"],
+    icon: "/tesda.png",
+  },
+  {
+    role: "Internship — IT Support Staff",
+    company: "TESDA Regional Operations Division",
+    location: "Cebu, Philippines",
+    period: "March 2023 — September 2023",
+    status: "completed",
+    summary:
+      "Created an Inventory System for the Provincial Training Center to keep every tool and piece of equipment in check for maintenance and inventory counts, alongside hardware and software support.",
+    tags: ["Inventory System", "Hardware & Software Support"],
     icon: "/tesda.png",
   },
 ]
@@ -88,8 +141,9 @@ export function Experience() {
             Career timeline.
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground max-w-2xl leading-relaxed">
-            Three years across government, fintech automation, and investment-ops — shipping
-            production systems end-to-end.
+            3+ years across government systems, HR and payroll, fleet-telematics billing, property
+            maintenance and new-homes operations — shipping production systems end to end for teams in
+            the USA, Australia and the Philippines.
           </p>
         </div>
 
@@ -147,6 +201,7 @@ export function Experience() {
                   {exp.summary}
                 </p>
 
+                {exp.bullets && exp.bullets.length > 0 && (
                 <ul className="space-y-2 mb-5">
                   {exp.bullets.map((b, idx) => (
                     <li key={idx} className="flex items-start gap-3 text-sm text-foreground/80 leading-relaxed">
@@ -155,6 +210,7 @@ export function Experience() {
                     </li>
                   ))}
                 </ul>
+                )}
 
                 <div className="flex flex-wrap gap-1.5">
                   {exp.tags.map((t) => (

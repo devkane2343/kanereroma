@@ -82,8 +82,8 @@ export function Contact() {
             Let&apos;s build something.
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-            Available for full-stack engagements, automation projects, and systems-architecture
-            consulting. Drop a line — I respond within 24 hours.
+            Available for full-stack, AI engineering and automation engagements. Drop a line — I
+            respond within 24 hours.
           </p>
         </div>
 
